@@ -1,0 +1,16 @@
+# Initialize git (if not done already)
+git init
+
+# Add all your files
+git add .
+
+# Create initial commit
+git commit -m "🌱 Initial commit: AgroConnect Smart Farming Platform"
+
+# Add GitHub repository (replace 'your-username' with your actual GitHub username)
+git remote add origin https://github.com/your-username/agroconnect-farming-platform.git
+
+# Push to GitHub
+git branch -M main
+git push -u origin main
+
